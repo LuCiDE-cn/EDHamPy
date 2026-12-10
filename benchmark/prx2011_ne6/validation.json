@@ -1,0 +1,193 @@
+{
+  "parameters": {
+    "Nx": 3,
+    "Ny": 6,
+    "Ne": 6,
+    "U": 1,
+    "t1": 1,
+    "t2": 0.2928932188134524,
+    "phi": 0.7853981633974483,
+    "M": 0
+  },
+  "lowest_states": [
+    [
+      0,
+      3,
+      9,
+      0,
+      0.1746676346779606,
+      0.0
+    ],
+    [
+      0,
+      3,
+      9,
+      1,
+      0.17721380228041533,
+      0.002546167602454741
+    ],
+    [
+      0,
+      3,
+      9,
+      2,
+      0.1915575023587745,
+      0.016889867680813908
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0.2621103462268798,
+      0.0874427115489192
+    ],
+    [
+      2,
+      0,
+      2,
+      0,
+      0.26211034622688106,
+      0.08744271154892047
+    ],
+    [
+      1,
+      3,
+      10,
+      0,
+      0.2684435294660951,
+      0.09377589478813453
+    ]
+  ],
+  "spread": 0.016889867680813908,
+  "gap": 0.07055284386810529,
+  "inversion_error": 3.774758283725532e-15,
+  "checks": [
+    {
+      "sector": 0,
+      "dimension": 1032,
+      "hermiticity": 9.290407949120233e-17,
+      "residual": 3.99316815737906e-14,
+      "dense_error": null
+    },
+    {
+      "sector": 1,
+      "dimension": 1035,
+      "hermiticity": 8.018277400070575e-17,
+      "residual": 8.562805838537463e-14,
+      "dense_error": null
+    },
+    {
+      "sector": 2,
+      "dimension": 1026,
+      "hermiticity": 8.056826810647837e-17,
+      "residual": 4.910069896740537e-14,
+      "dense_error": null
+    },
+    {
+      "sector": 3,
+      "dimension": 1044,
+      "hermiticity": 9.136210306811185e-17,
+      "residual": 3.051474594914332e-14,
+      "dense_error": 5.495603971894525e-15
+    },
+    {
+      "sector": 4,
+      "dimension": 1026,
+      "hermiticity": 8.403771505843199e-17,
+      "residual": 1.492035986290831e-14,
+      "dense_error": null
+    },
+    {
+      "sector": 5,
+      "dimension": 1035,
+      "hermiticity": 8.288123274111412e-17,
+      "residual": 1.192608007623581e-13,
+      "dense_error": null
+    },
+    {
+      "sector": 6,
+      "dimension": 1026,
+      "hermiticity": 8.635067969306773e-17,
+      "residual": 9.766424821226688e-14,
+      "dense_error": null
+    },
+    {
+      "sector": 7,
+      "dimension": 1035,
+      "hermiticity": 8.519419737574985e-17,
+      "residual": 1.8505900470047935e-13,
+      "dense_error": null
+    },
+    {
+      "sector": 8,
+      "dimension": 1026,
+      "hermiticity": 8.75071620103856e-17,
+      "residual": 3.337282389739721e-14,
+      "dense_error": null
+    },
+    {
+      "sector": 9,
+      "dimension": 1035,
+      "hermiticity": 8.288123274111412e-17,
+      "residual": 4.5945063318187186e-14,
+      "dense_error": null
+    },
+    {
+      "sector": 10,
+      "dimension": 1026,
+      "hermiticity": 8.673617379884035e-17,
+      "residual": 1.819090962496896e-13,
+      "dense_error": null
+    },
+    {
+      "sector": 11,
+      "dimension": 1035,
+      "hermiticity": 8.929100398805491e-17,
+      "residual": 1.4093519694882237e-13,
+      "dense_error": null
+    },
+    {
+      "sector": 12,
+      "dimension": 1026,
+      "hermiticity": 9.598803233738333e-17,
+      "residual": 5.090693989166609e-15,
+      "dense_error": null
+    },
+    {
+      "sector": 13,
+      "dimension": 1035,
+      "hermiticity": 8.712166790461299e-17,
+      "residual": 2.279209168468445e-14,
+      "dense_error": null
+    },
+    {
+      "sector": 14,
+      "dimension": 1026,
+      "hermiticity": 8.4037715058432e-17,
+      "residual": 1.368465811543695e-13,
+      "dense_error": null
+    },
+    {
+      "sector": 15,
+      "dimension": 1035,
+      "hermiticity": 7.825530347184262e-17,
+      "residual": 4.5766810796641084e-14,
+      "dense_error": null
+    },
+    {
+      "sector": 16,
+      "dimension": 1026,
+      "hermiticity": 9.136210306811185e-17,
+      "residual": 2.525698411279856e-13,
+      "dense_error": null
+    },
+    {
+      "sector": 17,
+      "dimension": 1035,
+      "hermiticity": 7.979727989493313e-17,
+      "residual": 1.9477573413604037e-13,
+      "dense_error": null
+    }
+  ]
+}

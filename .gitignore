@@ -1,0 +1,4 @@
+__pycache__/
+benchmark-results/
+ED_spec_*.pdf
+EDspec_*.pdf
