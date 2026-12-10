@@ -1,0 +1,12 @@
+# Store all text files with LF line endings in the repository, whatever the
+# per-machine core.autocrlf setting is. This keeps checkouts and diffs
+# identical on Windows, Linux and macOS.
+* text=auto eol=lf
+
+# Binary artefacts: never normalize, diff or merge them.
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.npz binary
+*.pdf binary

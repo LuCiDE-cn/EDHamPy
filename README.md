@@ -185,6 +185,7 @@ EDHamPy/
 ├── logo/
 ├── LICENSE
 ├── LICENSES/
+├── requirements.txt
 └── README.md
 ```
 
